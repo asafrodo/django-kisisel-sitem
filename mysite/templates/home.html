@@ -1,0 +1,44 @@
+{% load static %} <!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmet Asaf Alagöz WebSite </title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+</head>
+
+
+<body class="home-body">
+
+    <header><img src="{% static 'css/images/IMG-20230313-WA0022.jpg' %}" alt="Profil Fotoğrafı">
+        <h1> <i>Sa'fama Hoşgeldiniz!</i></h1>
+        <nav>
+            <ul class="ana-menu">
+                <li><a href="{% url 'cv' %}">Özgeçmiş -CV-</a></li>
+                <li><a href="#advice">Öneriler</a></li>
+                <li><a href="{% url 'projects' %}"> Projeler </a></li>
+            </ul>
+        </nav> 
+    </header>
+
+    <div class="container">
+        <main>
+        <article>
+            <h2>Proje Bilgilendirme</h2>
+            <p> Burası projelerimin kaba taslak içeriğini barındırır. Burada projelerimden veya öğrendiğim yeni bir teknolojiden bahsedebilirim.</p>
+        </article>
+        </main>
+
+        <aside id="about">
+        <h2>Hakkımda</h2>
+        <p>2002 yılının Mayıs 18'inde Bingöl/Merkez'de doğdum. İlkokul eğitimimi Yüzüncüyıl İlkokulunda tamamladıktan sonra 
+        Ortaokul eğitimimi Serkan Akyaz Ortaokulunda tamamladım. Lise eğitimimi ise Bingöl Hürriyet Fen Lisesinde tamamladım.
+        Lisans eğitimime T.C. İnönü Üniversitesi Mühendislik Fakültesi Bilgisayar Mühendisliği bölümünde devam etmekteyim.
+        </p>
+        </aside>
+    </div>
+
+
+</body>
+</html>

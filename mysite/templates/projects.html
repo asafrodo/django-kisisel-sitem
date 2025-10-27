@@ -1,0 +1,37 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projelerim</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body class="projects-body">
+
+    <div class="page-container"> 
+        <h1>Projelerim</h1>
+        <p class="page-subtitle">Aşağıda projelerim hakkında bilgiler bulabilirsiniz.</p>
+
+        <div class="project-grid">
+
+            {% for project in projects %}
+                <div class="project-card">
+                    <h3>{{ project.title }}</h3>
+                    <p class="project-description">
+                        {{ project.description }}
+                    </p>
+                    <p class="project-tech">
+                        <strong>Kullanılan Teknolojiler:</strong> {{ project.technologies }}
+                    </p>
+                    <a href="{% url 'project_detail' project.pk %}" class="project-link">Projeyi İncele →</a>
+                </div>
+            {% endfor %}
+
+        </div> <nav>
+            <ul class="project-menu">
+                <li><a href="{% url 'home' %}">Ana Sayfaya Dön</a></li> </ul>
+        </nav>
+
+    </div> </body>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deneme Sayfası</title>
+
+    <style>
+             h1{
+        color:darkgoldenrod;
+        text-align: center;
+        font-family:'Georgia',serif;} 
+
+
+            body {
+        background-color: lightgray;
+        font-family: Verdana;
+        font-size: 14px;}
+
+            h2{
+        color:darkgoldenrod;
+        font-family: 'Arial', sans-serif;}
+
+            li {
+        display: inline-block;
+        margin: 0 auto;}
+
+            a {
+        text-decoration: none;
+        color: darkblue;}
+
+            .ana-menu a{text-decoration:none;
+                color:white;
+                font-size:16px ;
+            }
+
+            .ana-menu a:hover {
+        color:darkgoldenrod;
+        text-decoration: underline;}
+
+            img{width:300px;
+                height:auto;
+                margin:0 auto;
+                border-radius:50%;
+                display: block;
+                position:fixed;
+                border: 5px solid white;}
+
+            main {
+        padding: 20px;
+        flex:3; /* Flex konteyner içinde 3 birim yer kaplasın */
+        background-color: white;
+        border-radius: 8px;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);}
+
+            aside{
+                padding:20px;
+                flex:1; /* Flex konteyner içinde 1 birim yer kaplasın */
+                background-color: white;
+                border-radius: 8px;
+                box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            .container{
+                display:flex;
+                gap: 20px;
+            }
+
+
+            nav {
+            background-color: #0f3954; /* Koyu gri bir arka plan rengi ekler */
+            padding: 15px 0;       /* Çubuğa dikeyde iç boşluk vererek onu daha uzun yapar */
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 1px; }
+
+
+            header{
+            background-color:rgb(216, 229, 240); /* Açık gri bir arka plan rengi */
+            padding-top: 20px;       /* Fotoğrafın üstüne boşluk ekler */
+            padding-bottom: 20px;    }
+            
+            </style>
+
+</head>
+
+
+<body>
+
+    <header>
+        <img src="IMG-20230313-WA0022.jpg" alt="">
+        <h1> <i>Sa'fama Hoşgeldiniz!</i></h1>
+        <nav>
+            <ul class="ana-menu">
+                <li><a href="#about">Hakkımda</a></li>
+                <li><a href="#career">Kariyer</a></li>
+                <li><a href="#projects">Projeler</a></li>
+            </ul>
+        </nav> 
+    </header>
+
+    <div class="container">
+        <main>
+        <article>
+            <h2>İlk Makale Başlığım</h2>
+            <p> Burası makalemin içeriği. Burada projelerimden veya öğrendiğim yeni bir teknolojiden bahsedebilirim.</p>
+        </article>
+        </main>
+
+        <aside id="about">
+        <h2>Hakkımda</h2>
+        <p> Buraya hakkımda bilgilerimi yazacağım</p>
+        </aside>
+    
+    </div>
+</body>
+</html>

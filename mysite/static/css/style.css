@@ -1,0 +1,162 @@
+/* === GENEL SAYFA STİLLERİ === */
+
+body {
+    background-color: #f8f9fa; /* Arka planı sert gri yerine çok açık, modern bir gri yaptık */
+    font-family: Verdana, sans-serif;
+    font-size: 14px;
+    color: #333333; /* Varsayılan metin rengini daha yumuşak bir siyaha çevirdik */
+    margin: 0; /* Tarayıcının varsayılan boşluklarını sıfırlamak için eklendi */
+    padding: 0; /* Tarayıcının varsayılan boşluklarını sıfırlamak için eklendi */
+}
+
+a {
+    text-decoration: none;
+    color: #3498db; /* Varsayılan link rengini canlı mavi yaptık */
+}
+
+
+/* === HEADER ve NAVİGASYON BÖLÜMÜ === */
+
+header {
+    background-color: #FFFFFF; /* Header arka planını beyaz yaparak daha temiz bir görünüm sağladık */
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e7e7e7; /* Header'ı sayfadan ayırmak için ince bir çizgi ekledik */
+}
+
+img {
+    width: 250px; /* Fotoğrafı biraz küçülterek daha zarif hale getirdik */
+    height: auto;
+    margin: 0 auto;
+    border-radius: 50%;
+    display: block;
+    border: 5px solid white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Fotoğrafa hafif bir gölge ekledik */
+}
+
+nav {
+    background-color: #2c3e50; /* Navigasyon çubuğunu profesyonel koyu mavi yaptık */
+    padding: 10px 0;
+    text-align: center;
+    border-radius: 8px;
+    margin-top: 20px; /* Fotoğrafla arasında boşluk bıraktık */
+}
+
+.ana-menu a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: bold; /* Menü yazılarını daha belirgin yaptık */
+}
+
+.ana-menu a:hover {
+    color: #3498db; /* Üzerine gelinceki rengi canlı mavi yaptık */
+    text-decoration: none; /* Alt çizgiyi kaldırdık, sadece renk değişimi yeterli */
+}
+
+
+/* === ANA İÇERİK BÖLÜMÜ (main, aside) === */
+
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 20px; /* İçerik kutularının sayfa kenarlarına yapışmasını engelledik */
+}
+
+main,
+aside {
+    padding: 20px;
+    flex: 3;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); /* Gölgeleri daha yumuşak hale getirdik */
+}
+
+aside {
+    flex: 1; /* Aside'ın flex değeri zaten doğruydu */
+}
+
+h1 {
+    color: #2c3e50; /* Başlık rengini ana rengimiz olan koyu mavi yaptık */
+    text-align: center;
+    font-family: 'Georgia', serif;
+}
+
+h2 {
+    color: #2c3e50; /* Alt başlıkları da ana rengimiz olan koyu mavi yaptık */
+    font-family: 'Arial', sans-serif;
+    border-bottom: 1px solid #eee; /* Başlıkları içerikten ayırmak için ince bir çizgi ekledik */
+    padding-bottom: 10px;
+}
+
+
+/* === PROJELER SAYFASI ÖZEL STİLLERİ === */
+
+.projects-body h1 {
+    color: #2c3e50; /* Rengi diğer h1 ile aynı yaptık */
+    text-align: center;
+    font-family: 'Georgia', serif;
+}
+
+.project-paragraf {
+    line-height: 1.6;
+    margin-bottom: 15px;
+    color: #555555; /* Turuncu yerine daha sakin bir gri tonu kullandık */
+    font-family: 'Tahoma', sans-serif;
+}
+
+.project-menu a {
+    text-decoration: none;
+    color: white; /* Bu stiller zaten ana menüden miras alınabilir ama şimdilik kalsın */
+    font-size: 14px;
+}
+
+.project-menu a:hover {
+    color: #3498db; /* Rengi ana menüdekiyle aynı yaptık */
+    text-decoration: underline;
+}
+
+/* === LİSTE ELEMANLARI (MENÜ) === */
+
+li {
+    display: inline-block;
+    margin: 0 15px; /* Boşluğu biraz artırdık */
+}
+
+.project-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.project-card {
+    background-color: #ffffff;
+    border:1px solid #e7e7e7;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card h3 {
+    margin-top: 0;
+    color: #2c3e50;
+}
+.project-description {
+    flex-grow: 1; /* Açıklamanın esneyerek boşluğu doldurmasını sağlar */
+    color: #555555;
+}
+.project-tech {
+    font-size: 13px;
+    color: #777777;
+    margin-top: 15px;
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #3498db;
+    text-align: right; /* Linki kartın sağına yaslar */
+}

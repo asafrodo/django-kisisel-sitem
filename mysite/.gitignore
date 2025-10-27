@@ -1,0 +1,12 @@
+# Sanal ortam klasörünü yoksay
+venv/
+
+# Veritabanını yoksay
+db.sqlite3
+
+# Python'un geçici dosyalarını yoksay
+__pycache__/
+*.pyc
+
+# Statik dosyaları (Toplandıktan sonra)
+staticfiles/
