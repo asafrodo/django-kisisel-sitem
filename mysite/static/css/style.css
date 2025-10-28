@@ -160,3 +160,53 @@ li {
     color: #3498db;
     text-align: right; /* Linki kartın sağına yaslar */
 }
+/* === FOOTER BÖLÜMÜ === */
+
+footer {
+    background-color: #2c3e50; /* Footer arka planını, navigasyon çubuğu gibi koyu mavi yapıyoruz. */
+    color: #ecf0f1; /* İçindeki metin rengini açık gri/beyaz yapıyoruz. */
+    padding: 30px 20px; /* İçine üstten-alttan 30px, sağdan-soldan 20px boşluk veriyoruz. */
+    margin-top: 40px; /* Üstündeki ana içerik ile arasına boşluk koyar. */
+    text-align: center; /* İçindeki her şeyi (resim, yazı) ortalar. */
+}
+
+.reklam-linki-footer {
+    display: inline-block; /* Linkin bir blok gibi davranmasını ama sadece kendi genişliği kadar yer kaplamasını sağlar. */
+    margin-bottom: 20px; /* Altındaki telif hakkı yazısıyla arasına boşluk koyar. */
+}
+
+.reklam-cercevesi-footer {
+    max-width: 500px; /* Reklam alanının genişliğini en fazla 500px ile sınırlar. Bu, büyük ekranlarda çok devasa görünmesini engeller. */
+    border-radius: 3px; 
+    overflow: hidden;
+    background-color: #34495e; /* Resim yüklenene kadar koyu bir arka plan gösterir. */
+    margin: 0 auto; /* Kendini footer içinde yatay olarak ortalar. */
+}
+
+.reklam-cercevesi-footer img {
+    width: 100%; /* Resmin, çerçevenin genişliğine tam olarak uymasını sağlar. */
+    height: auto; /* Yüksekliğin otomatik ayarlanmasını sağlayarak resmin oranını korur. */
+    display: block; /* Resmin altındaki istenmeyen küçük boşluğu kaldırır. */
+    transition: opacity 0.3s ease; /* Üzerine gelinceki efekti pürüzsüzleştirir. */
+}
+
+.reklam-linki-footer:hover img {
+    opacity: 0.85; /* Linkin üzerine gelince resmin biraz soluklaşması, tıklanabilir olduğunu hissettirir. */
+}
+/* === FOOTER - SOSYAL MEDYA SİMGELERİ === */
+
+.social-icons {
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.social-icons a {
+    color: #ecf0f1; /* Simge rengini açık gri/beyaz yapar */
+    font-size: 28px; /* Simge boyutunu büyütür */
+    margin: 0 10px; /* Simgeler arasına boşluk koyar */
+    transition: color 0.3s ease; /* Renk değişim efektini pürüzsüzleştirir */
+}
+
+.social-icons a:hover {
+    color: #3498db; /* Üzerine gelince simge rengini canlı mavi yapar */
+}

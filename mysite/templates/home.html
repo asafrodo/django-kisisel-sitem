@@ -1,16 +1,11 @@
-{% load static %} <!DOCTYPE html>
-<html lang="tr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ahmet Asaf Alagöz WebSite </title>
-    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+{% extends "base.html" %}
+{% load static %}
 
-</head>
+{% block title %}Ana Sayfa - Ahmet Asaf Alagöz{% endblock %}
 
+{% block content %}
 
 <body class="home-body">
-
     <header><img src="{% static 'css/images/IMG-20230313-WA0022.jpg' %}" alt="Profil Fotoğrafı">
         <h1> <i>Sa'fama Hoşgeldiniz!</i></h1>
         <nav>
@@ -39,6 +34,24 @@
         </aside>
     </div>
 
+    <footer>
+        <div class="footer-container">
+            <a href="https://www.atadanurunler.com" class="reklam-linki-footer">
+                <div class="reklam-cercevesi-footer">
+                    <img src="{% static 'css/images/Adsız.jpg' %}" alt="Reklam Alanı">
+                </div>
+            </a>
+            <div class="social-icons">
+            <a href="https://www.instagram.com/asafalagozz/" target="_blank">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="mailto:ahmetasafalagoz@gmail.com">
+                <i class="fas fa-envelope"></i>
+            </a>
+        </div>
+            <p>&copy; 2025 Ahmet Asaf Alagöz. Tüm Hakları Saklıdır.</p>
+        </div>
+    </footer>
 
 </body>
-</html>
+    {% endblock %}
